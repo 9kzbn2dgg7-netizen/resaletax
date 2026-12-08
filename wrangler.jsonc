@@ -1,0 +1,12 @@
+{
+  "name": "resaletax-co-uk",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "resaletax.co.uk", "custom_domain": true }
+  ]
+}

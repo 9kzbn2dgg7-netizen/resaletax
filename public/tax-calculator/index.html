@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Selling Tax Calculator UK (2026/27 &amp; 2027/28) | ResaleTax</title>
+<meta name="description" content="Selling on Vinted, eBay, Depop or Etsy? Check in one minute whether you need to tell HMRC and how much tax you might owe, including the new £3,000 trading allowance from April 2027.">
+<link rel="canonical" href="https://resaletax.co.uk/tax-calculator/">
+<meta property="og:title" content="Online Selling Tax Calculator UK (2026/27 &amp; 2027/28) | ResaleTax">
+<meta property="og:description" content="Selling on Vinted, eBay, Depop or Etsy? Check in one minute whether you need to tell HMRC and how much tax you might owe, including the new £3,000 trading allowance from April 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://resaletax.co.uk/tax-calculator/">
+<link rel="preload" href="/assets/fonts/dmsans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Do I have to pay tax on things I sell on Vinted or eBay?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not if you are selling your own used belongings for less than you paid for them. That is not trading, so there is normally no Income Tax. Tax only comes into play if you buy or make things in order to sell them at a profit."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much can I sell online before paying tax in the UK?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "If you are trading, the first £1,000 of sales each tax year is covered by the trading allowance in 2026/27. From 6 April 2027 that rises to £3,000. The allowance applies to your total sales across all platforms, before costs."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Vinted or eBay report my sales to HMRC?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Platforms must share your details with HMRC if you make at least 30 sales or earn around £1,700 (€2,000) in a calendar year. Being reported does not mean you owe tax; it only gives HMRC visibility of your sales."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should I use the trading allowance or claim my expenses?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You can use one or the other, not both. If your costs (stock, fees, postage) are higher than the allowance, claiming actual expenses usually leaves you with a lower taxable profit."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I live in Scotland. Does this calculator work for me?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The trading allowance and National Insurance work the same in Scotland, but Scottish Income Tax bands are different. The calculator currently uses the rates for England, Wales and Northern Ireland, so treat the Income Tax figure as a rough guide."
+   }
+  }
+ ]
+}
+</script>
+<script src="/assets/calculator.js" defer></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="ResaleTax home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 8a4 4 0 0 1 4-4h12.3a4 4 0 0 1 2.8 1.2l13.7 13.7a4 4 0 0 1 0 5.6L24.5 36.8a4 4 0 0 1-5.6 0L5.2 23.1A4 4 0 0 1 4 20.3z" fill="#ff6b4a"/><circle cx="12" cy="12" r="3.2" fill="#fbf7f0"/><text x="22" y="29" font-family="DM Sans,Arial,sans-serif" font-weight="800" font-size="14" fill="#fff" text-anchor="middle">£</text></svg><div>resale<span>tax</span></div></a>
+    <nav><a href="/vinted-tax/">Vinted</a><a href="/ebay-tax/">eBay</a><a href="/depop-tax/">Depop</a><a href="/etsy-tax/">Etsy</a><a href="/guides/">Guides</a><a class="cta" href="/tax-calculator/">Calculator</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="badge">Updated for the new £3,000 allowance from April 2027</span>
+    <h1>Online selling tax calculator for UK sellers</h1>
+    <p class="lead">Selling on Vinted, eBay, Depop, Etsy or Facebook Marketplace? Find out in one minute whether you need to tell HMRC, and roughly how much tax you might owe.</p>
+    <div class="meta"><span>Last checked 8 December 2026</span><span>Based on <a href="#sources">GOV.UK guidance</a></span><span>Independent, not affiliated with HMRC</span></div>
+  </section>
+
+<form class="card" id="calc" novalidate>
+    <div class="step">
+      <span class="step-label">1. Which tax year?</span>
+      <div class="choices cols-2">
+        <div class="choice">
+          <input type="radio" name="year" id="y2627" value="2026-27" checked>
+          <label for="y2627"><strong>2026/27</strong><small>6 Apr 2026 – 5 Apr 2027 · £1,000 allowance</small></label>
+        </div>
+        <div class="choice">
+          <input type="radio" name="year" id="y2728" value="2027-28">
+          <label for="y2728"><strong>2027/28</strong><small>6 Apr 2027 – 5 Apr 2028 · £3,000 allowance</small></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-label">2. What do you mostly sell?</span>
+      <div class="choices">
+        <div class="choice">
+          <input type="radio" name="kind" id="kOwn" value="own" checked>
+          <label for="kOwn"><strong>My own used things</strong><small>Clearing out clothes, toys, gadgets I bought for myself</small></label>
+        </div>
+        <div class="choice">
+          <input type="radio" name="kind" id="kTrade" value="trade">
+          <label for="kTrade"><strong>Things I buy to resell, or make to sell</strong><small>Charity-shop flips, clearance stock, handmade items</small></label>
+        </div>
+        <div class="choice">
+          <input type="radio" name="kind" id="kMix" value="mix">
+          <label for="kMix"><strong>A mix of both</strong><small>Only the reselling and making part counts below</small></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="step" id="moneyStep" hidden>
+      <span class="step-label">3. Your numbers for the tax year</span>
+      <div class="fields">
+        <div class="field">
+          <label for="gross">Total sales income</label>
+          <div class="money"><span>£</span><input id="gross" inputmode="decimal" placeholder="0"></div>
+          <p class="hint">All platforms added together, before any costs. Leave out sales of your own used things.</p>
+        </div>
+        <div class="field">
+          <label for="costs">Your costs</label>
+          <div class="money"><span>£</span><input id="costs" inputmode="decimal" placeholder="0"></div>
+          <p class="hint">Stock you bought, materials, platform fees, postage, packaging.</p>
+        </div>
+        <div class="field full">
+          <label for="other">Other income this tax year (salary, pension, etc.)</label>
+          <div class="money"><span>£</span><input id="other" inputmode="decimal" placeholder="0"></div>
+          <p class="hint">Before tax. This decides which tax band your selling profit falls into.</p>
+        </div>
+      </div>
+    </div>
+
+    <button type="submit" class="calc">Check my situation</button>
+  </form>
+
+  <section class="card" id="result" aria-live="polite"></section>
+
+  <article class="content">
+    <h2>How tax on online selling works in the UK</h2>
+    <p>HMRC makes one key distinction: are you <strong>decluttering</strong> or are you <strong>trading</strong>?</p>
+    <h3>Selling your own things: usually no tax</h3>
+    <p>Selling clothes, furniture or gadgets you originally bought for yourself is not trading. You are almost always selling for less than you paid, so there is no profit to tax. Capital Gains Tax only becomes relevant for valuable items, and even then most single items sold for under £6,000 are exempt.</p>
+    <h3>Buying or making things to sell: trading rules apply</h3>
+    <p>If you buy items to resell at a profit, or make products to sell, HMRC treats it as trading. You then get a tax-free <strong>trading allowance</strong>: £1,000 a year in 2026/27, rising to <strong>£3,000 from 6 April 2027</strong>. The allowance covers your total sales across all platforms, counted before costs. Go above it and you need to register for Self Assessment.</p>
+    <h3>Allowance or expenses: you pick one</h3>
+    <p>Once your sales are over the allowance, you can either deduct the allowance from your sales, or deduct your actual costs. You cannot do both. The calculator above compares the two and shows which one leaves you with the lower tax bill.</p>
+    <h3>What platforms tell HMRC</h3>
+    <p>Since January 2024, platforms such as Vinted, eBay, Etsy and Depop must pass seller details to HMRC once you make at least 30 sales or earn about £1,700 (€2,000) in a calendar year. This is not a new tax. It just means HMRC can see your sales, so it pays to know which side of the line you are on.</p>
+    <h2>Tax guides per platform</h2>
+    <div class="cards"><a href="/vinted-tax/"><strong>Vinted</strong><span>Wardrobe clear-outs vs reselling</span></a><a href="/ebay-tax/"><strong>eBay</strong><span>Private sellers, flipping and big-ticket items</span></a><a href="/depop-tax/"><strong>Depop</strong><span>Vintage sourcing and reselling</span></a><a href="/etsy-tax/"><strong>Etsy</strong><span>Handmade and craft sellers</span></a><a href="/facebook-marketplace-tax/"><strong>Facebook Marketplace</strong><span>Local sales, cash and upcycling</span></a></div>
+
+    <h2>Frequently asked questions</h2>
+    <details>
+      <summary>Do I have to pay tax on things I sell on Vinted or eBay?</summary>
+      <p>Not if you are selling your own used belongings for less than you paid for them. That is not trading, so there is normally no Income Tax. Tax only comes into play if you buy or make things in order to sell them at a profit.</p>
+    </details>
+    <details>
+      <summary>How much can I sell online before paying tax in the UK?</summary>
+      <p>If you are trading, the first £1,000 of sales each tax year is covered by the trading allowance in 2026/27. From 6 April 2027 that rises to £3,000. The allowance applies to your total sales across all platforms, before costs.</p>
+    </details>
+    <details>
+      <summary>Does Vinted or eBay report my sales to HMRC?</summary>
+      <p>Platforms must share your details with HMRC if you make at least 30 sales or earn around £1,700 (€2,000) in a calendar year. Being reported does not mean you owe tax; it only gives HMRC visibility of your sales.</p>
+    </details>
+    <details>
+      <summary>Should I use the trading allowance or claim my expenses?</summary>
+      <p>You can use one or the other, not both. If your costs (stock, fees, postage) are higher than the allowance, claiming actual expenses usually leaves you with a lower taxable profit.</p>
+    </details>
+    <details>
+      <summary>I live in Scotland. Does this calculator work for me?</summary>
+      <p>The trading allowance and National Insurance work the same in Scotland, but Scottish Income Tax bands are different. The calculator currently uses the rates for England, Wales and Northern Ireland, so treat the Income Tax figure as a rough guide.</p>
+    </details>
+    <section class="sources" id="sources"><h2>Sources</h2><ul><li><a href="https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income" rel="nofollow noopener" target="_blank">Tax-free allowances on property and trading income</a></li><li><a href="https://www.gov.uk/government/publications/income-tax-increasing-the-trading-allowance/increasing-the-trading-allowance" rel="nofollow noopener" target="_blank">Increasing the trading allowance to £3,000 (HMRC policy paper)</a></li><li><a href="https://www.gov.uk/income-tax-rates" rel="nofollow noopener" target="_blank">Income Tax rates and Personal Allowances</a></li><li><a href="https://www.gov.uk/self-employed-national-insurance-rates" rel="nofollow noopener" target="_blank">Self-employed National Insurance rates</a></li><li><a href="https://www.gov.uk/guidance/selling-goods-or-services-on-a-digital-platform" rel="nofollow noopener" target="_blank">Selling goods or services on a digital platform</a></li><li><a href="https://www.gov.uk/register-for-self-assessment" rel="nofollow noopener" target="_blank">Register for Self Assessment</a></li></ul><p>We check these sources whenever the rules change and at the start of every tax year. Spotted something out of date? <a href="/about/#contact">Let us know</a>.</p></section>
+  </article>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <nav><a href="/">Home</a><a href="/tax-calculator/">Calculator</a><a href="/vinted-tax/">Vinted</a><a href="/ebay-tax/">eBay</a><a href="/depop-tax/">Depop</a><a href="/etsy-tax/">Etsy</a><a href="/facebook-marketplace-tax/">Facebook Marketplace</a><a href="/guides/">Guides</a><a href="/about/">About</a><a href="/privacy/">Privacy</a></nav>
+    <p><strong>ResaleTax</strong> is an independent guide and is not affiliated with HMRC or any selling platform. Information is general and not tax advice. Rates checked December 2026.</p>
+  </div>
+</footer>
+</body>
+</html>
